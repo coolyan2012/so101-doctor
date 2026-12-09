@@ -1,0 +1,15 @@
+SO-101 Doctor
+Copyright 2026 Yan Xia
+
+This product is a personal project of Yan Xia (PlayYan Robotics Lab).
+It is not affiliated with Hugging Face, Seeed Studio, or any employer.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+LeRobot (https://github.com/huggingface/lerobot) is a separate project,
+also under the Apache License, Version 2.0. This repository does not
+vendor LeRobot source code.
